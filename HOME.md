@@ -1,22 +1,50 @@
-# La referencia del lenguaje zypherscript 
+# Ciclos
 
-### Este manual de referencia describe la sintaxis y la "semántica central" del lenguaje. Es conciso, pero intenta ser exacto y completo. Proporciona una descripción detallada de la sintaxis y semántica del lenguaje de programación Zypherscript que además cubre los aspectos fundamentales del lenguaje.
+## Sentencia Wholzy
 
+ La sentencia wholzy es una estructura de control de flujo que permite ejecutar un bloque de código repetidamente mientras se cumpla una condición específica.
 
-```html
+ ### Sintaxis
+
 <style>
+
+    .coment {
+        color: gray;        
+    }
     .reserved {
-        color: blue; /* Cambia el color a tu preferencia */
+        color: green; /* Cambia el color a tu preferencia */
+    }
+
+    .condicional{
+        color: red;
+    }
+
+    .llave{
+        color: red;
     }
 </style>
 
 <code>
-    Wholzy <span class="reserved">condición</span>:
-    $$
-    bloque de código para ejecutar
+    <span class="reserved">Wholzy </span>condición:
+    </br>$$
+    bloque de código para ejecutar<br>
     $$…
 </code>
 
 
+### Donde
 
+Condicion: Es una expresión booleana que se evalúa antes de cada iteración del bucle. Si la condición es True, el bloque de código dentro del bucle se ejecuta; de lo contrario, el bucle termina.
+
+### Ejemplo
+
+
+
+   </br><span class="coment">$$ ejemplo de ciclo que cuenta hasta 5</span><br>
+   <code>
+     Contador = 1
+    <span class="reserved"> Wholzy </span> contador  <=1:
+	</br> <span class="reserved">Prontzy </span>¡”Contador: ”, contador!<br>
+	Contador +=1
+</code>
  
