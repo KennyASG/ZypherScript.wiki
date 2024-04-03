@@ -1,52 +1,20 @@
-# Ciclos
-
-## Sentencia Wholzy
-
- La sentencia wholzy es una estructura de control de flujo que permite ejecutar un bloque de código repetidamente mientras se cumpla una condición específica.
-
- ### Sintaxis
-
-<style>
-
-    .coment {
-        color: gray;        
-    }
-    .reserved {
-        color: green; /* Cambia el color a tu preferencia */
-    }
-
-    .condicional{
-        color: red;
-    }
-
-    .llave{
-        color: red;
-    }
-</style>
-
-<code>
-    <span class="reserved">Wholzy </span>condición:
-    </br>$$
-    bloque de código para ejecutar<br>
-    $$…
-</code>
-
-
-### Donde
-
-Condicion: Es una expresión booleana que se evalúa antes de cada iteración del bucle. Si la condición es True, el bloque de código dentro del bucle se ejecuta; de lo contrario, el bucle termina.
-
-### Ejemplo
-
-
-
-   </br><span class="coment">$$ ejemplo de ciclo que cuenta hasta 5</span><br>
-   <code>
-     Contador = 1
-    <span class="reserved"> Wholzy </span> contador  <=1:
-	</br> <span class="reserved">Prontzy </span>¡”Contador: ”, contador!<br>
-	Contador +=1
-</code>
-
-
- 
+# Texto : Escribiría un título grande
+## Texto : Este sería un título mediano
+### Texto : Título pequeño
+[[Nombre de la página a enlazar]] : Enlace a una página del Wiki
+[Texto de enlace externo](http://www.destinodelenlace.com) : Enlace a un destino externo a la Wiki
+![Texto alternativo a la imagen](http://www.destinoimagen.com/img/imagen.png) : Imagen y texto alternativo
+**Texto** : Texto en negrita
+_Texto_ : Texto en cursiva
+«`xml
+<tag>Codigo xml</tag>
+«` : Esto escribiría un bloque de código XML
+«`txt
+Código en texto plano
+«` : Esto escribiría un bloque de código en texto plano
++ Texto : Elemento de lista no numerada
+– Texto : Elemento de lista no numerada
+* Texto : Elemento de lista no numerada
+1. Texto : Elemento de lista numerada
+*** : Separador
+> Texto : Bloque de texto
