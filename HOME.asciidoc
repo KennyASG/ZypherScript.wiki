@@ -8,4 +8,4 @@
 </code>
 ++++
 
-
+<span style="color: blue;">Este texto estará en azul</span>
