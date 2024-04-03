@@ -7,12 +7,7 @@
 
  ### Sintaxis
 
-[[Wholzy]] : condición:
-[Wholzy]()
-
-	bloque de código para ejecutar
-	….
-
+![image](https://github.com/KennyASG/ZypherScript/assets/103052004/9599308f-f960-4b16-88ae-66537c1bc8be)
 
 
 ### Donde
@@ -21,11 +16,8 @@ Condicion: Es una expresión booleana que se evalúa antes de cada iteración de
 
 ### Ejemplo
 
-$$ ejemplo de ciclo que cuenta hasta 5
-Contador = 1
-[Wholzy] contador  <=1:
-	[Prontzy] ¡”Contador: ”, contador!
-	Contador +=1
+![image](https://github.com/KennyASG/ZypherScript/assets/103052004/8abbca40-92f0-4edf-b2bb-4bf7bcaa1f27)
+
 
 
 
