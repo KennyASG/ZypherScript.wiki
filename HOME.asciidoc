@@ -49,4 +49,31 @@ Condicion: Es una expresión booleana que se evalúa antes de cada iteración de
 </code>
  
 
+++++
+<style>
+
+    .coment {
+        color: gray;        
+    }
+    .reserved {
+        color: green; /* Cambia el color a tu preferencia */
+    }
+
+    .condicional{
+        color: red;
+    }
+
+    .llave{
+        color: red;
+    }
+</style>
+
+<code>
+    <span class="reserved">Wholzy </span>condición:
+    </br>$$
+    bloque de código para ejecutar<br>
+    $$…
+</code>
+++++
+
 
