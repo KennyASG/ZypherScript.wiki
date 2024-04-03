@@ -7,7 +7,8 @@
 
  ### Sintaxis
 
-[Wholzy] condición: 
+[[Wholzy]] : condición:
+[Wholzy]()
 	$$bloque de código para ejecutar
 	$$….
 
