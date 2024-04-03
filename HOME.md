@@ -1,20 +1,31 @@
-# Texto : Escribiría un título grande
-## Texto : Este sería un título mediano
-### Texto : Título pequeño
-[[Nombre de la página a enlazar]] : Enlace a una página del Wiki
-[Texto de enlace externo](http://www.destinodelenlace.com) : Enlace a un destino externo a la Wiki
-![Texto alternativo a la imagen](http://www.destinoimagen.com/img/imagen.png) : Imagen y texto alternativo
-**Texto** : Texto en negrita
-_Texto_ : Texto en cursiva
-«`xml
-<tag>Codigo xml</tag>
-«` : Esto escribiría un bloque de código XML
-«`txt
-Código en texto plano
-«` : Esto escribiría un bloque de código en texto plano
-+ Texto : Elemento de lista no numerada
-– Texto : Elemento de lista no numerada
-* Texto : Elemento de lista no numerada
-1. Texto : Elemento de lista numerada
-*** : Separador
-> Texto : Bloque de texto
+# Ciclos
+
+## Sentencia Wholzy
+
+ La sentencia wholzy es una estructura de control de flujo que permite ejecutar un bloque de código repetidamente mientras se cumpla una condición específica.
+
+
+ ### Sintaxis
+
+[Wholzy] condición: 
+	$$bloque de código para ejecutar
+	$$….
+
+
+
+### Donde
+
+Condicion: Es una expresión booleana que se evalúa antes de cada iteración del bucle. Si la condición es True, el bloque de código dentro del bucle se ejecuta; de lo contrario, el bucle termina.
+
+### Ejemplo
+
+$$ ejemplo de ciclo que cuenta hasta 5
+Contador = 1
+[Wholzy] contador  <=1:
+	[Prontzy] ¡”Contador: ”, contador!
+	Contador +=1
+
+
+
+
+ 
