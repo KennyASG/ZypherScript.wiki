@@ -9,8 +9,9 @@
 
 [[Wholzy]] : condición:
 [Wholzy]()
-	$$bloque de código para ejecutar
-	$$….
+
+	bloque de código para ejecutar
+	….
 
 
 
