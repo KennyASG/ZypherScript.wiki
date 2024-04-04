@@ -63,6 +63,7 @@ Representa el valor booleano falso. Es una de las constantes booleanas predefini
 #### Donde
 
 ![image](https://github.com/KennyASG/ZypherScript/assets/103052004/63b00ef5-af9b-498e-bb94-510e9abf3491)
+
 El valor de la variable estara definica como booleana y el valor sera falso
 
 #### Ejemplo
