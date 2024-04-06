@@ -1,21 +1,3 @@
-<style>
-
-    .coment {
-        color: gray;  /* Color comentarios */      
-    }
-    .reserved {
-        color: green; /* Color palabras reservadas */
-    }
-
-    .puntuacion{
-        color: red; /* Color signos de puntuacion */
-    }
-
-    .llave{
-        color: red; /* Color llaves */
-    }
-</style>
-
 
 # Documentación Zypherscript
 
