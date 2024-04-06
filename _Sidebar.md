@@ -1,1 +1,0 @@
-* [Alfabeto](https://github.com/KennyASG/ZypherScript/wiki/Alfabeto)
