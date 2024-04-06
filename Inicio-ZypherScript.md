@@ -12,4 +12,4 @@ Esta documentación está diseñada para servir como una guía completa para el 
 
 ### ¿Qué es Zypherscript? 
 
-Zypherscript es un lenguaje de programación creado con el propósito de combinar la familiaridad de la sintaxis de Python con la flexibilidad y la potencia para abordar una variedad de problemas de programación. Inspirado en el diseño de Python, Zypherscript busca proporcionar a los desarrolladores una experiencia intuitiva y productiva, al tiempo que promueve la legibilidad y la simplicidad del código. 
+Zypherscript es un lenguaje de programación creado con el propósiao de combinar la familiaridad de la sintaxis de Python con la flexibilidad y la potencia para abordar una variedad de problemas de programación. Inspirado en el diseño de Python, Zypherscript busca proporcionar a los desarrolladores una experiencia intuitiva y productiva, al tiempo que promueve la legibilidad y la simplicidad del código. 
