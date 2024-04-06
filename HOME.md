@@ -1,21 +1,3 @@
-<style>
-
-    .coment {
-        color: gray;  /* Color comentarios */      
-    }
-    .reserved {
-        color: green; /* Color palabras reservadas */
-    }
-
-    .puntuacion{
-        color: red; /* Color signos de puntuacion */
-    }
-
-    .llave{
-        color: red; /* Color llaves */
-    }
-</style>
-
 
 # Documentación Zypherscript
 
@@ -51,47 +33,56 @@ nombre_de_variable = valor
 ```
 
 #### Donde
-<code>nombre_de_variable</code> Es el nombre que se le asigna a la variable
+```
+nombre_de_variable Es el nombre que se le asigna a la variable
 
-<code>valor</code> Es el valor que se le asigna a la variable
-
+valor Es el valor que se le asigna a la variable
+```
 
 #### Ejemplo
 
 <code>
-x = 5 
-</br>nombre = "Juan" <br>
-lista = /1, 2, 3 \ 
-
-<span class="coment">$$ En este ejemplo, se declaran tres variables: "x" que almacena un entero, "nombre" que almacena una cadena de texto, y "lista" que almacena una lista de números. </span><br>
-</code>
+![image](https://github.com/KennyASG/ZypherScript/assets/103052004/74dceca7-e876-4ffa-b288-a0e6d7a1140c)
 
 #### Uso
 Las variables se utilizan para almacenar valores que pueden ser referenciados y manipulados en Zypherscript. Son fundamentales para almacenar datos temporales, resultados de cálculos y cualquier otra información necesaria para la ejecución del programa. 
 
 
 ## Palabras Clave
+### Sentencia Ritarnzy 
+Se utiliza dentro de una función para devolver un valor específico al punto de llamada del programa. 
+
+#### Sintaxis
+![image](https://github.com/KennyASG/ZypherScript/assets/103052004/b32c97e6-5900-4610-826b-900514f979c7)
+
+#### Donde
+```
+nombre_funcion: Es el nombre de la función. 
+
+parametros: Son los parámetros que puede tomar la función (opcional). 
+
+valor_a_devolver: Es el valor que la función devolverá al lugar donde fue llamada. 
+
+```
+#### Ejemplo
+![image](https://github.com/KennyASG/ZypherScript/assets/103052004/de3ca4ca-37e3-4cf5-b4be-f5b79f53c6da)
+
+#### Uso
+
+Puede devolver cualquier tipo de dato válido en zypherscript, incluyendo números, cadenas, listas, tuplas, diccionarios, entre otros. 
+
+
 ### Sentencia Felsizy 
 Representa el valor booleano falso. Es una de las constantes booleanas predefinidas  y se utiliza para representar la negación o la ausencia de una condición verdadera. 
 #### Sintaxis
 
-<code>
-variable = <span class="reserved"> felsizy </span>
-</code>
+![image](https://github.com/KennyASG/ZypherScript/assets/103052004/148193e5-d081-45e2-9a3d-a9e5a1d72446)
 
 #### Donde
-<code>
-variable = <span class="reserved"> felsizy </span>
-</code>
-
-El valor de la variable estara definica como booleana y el valor sera falso
+![image](https://github.com/KennyASG/ZypherScript/assets/103052004/616b3dea-26e0-45dc-a5bf-337cb1cd429d)
 
 #### Ejemplo
-<code>
-x = <span class="reserved"> felsizy </span>
-</br> <span class="reserved">ofzy </span>  x: <br>
-<span class="reserved">  Prontzy </span> ¡"Esto no se imprimirá"! 
-</code>
+
 
 #### Uso
 Se utiliza en expresiones booleanas para representar una condición falsa. Puede ser utilizado en declaraciones condicionales y cualquier contexto donde se requiera una evaluación booleana
@@ -101,25 +92,18 @@ Representa la ausencia de un valor definido. Es una constante especial y se util
 
 #### Sintaxis
 
-<code>
-variable = <span class="reserved"> Nunizy </span>
-</code>
+![image](https://github.com/KennyASG/ZypherScript/assets/103052004/64682b99-694f-431b-a048-865250a338cf)
+
 
 #### Donde
 
-<code>
-variable = <span class="reserved"> Nunizy </span>
-</code>
+
 
 El valor de la variable estara definica como booleana y el valor sera vacia
 
 #### Ejemplo
 
-<code>
-x = <span class="reserved"> nunizy </span>
-</br> <span class="reserved">ofzy </span>x: <br>
-<span class="reserved">  Prontzy </span> ¡"La variable x aún no tiene un valor asignado"!
-</code>
+
 
 #### Uso
 se utiliza para representar la ausencia de un valor válido. Puede ser utilizado como un valor de retorno de funciones que no devuelven ningún resultado, para inicializar variables que aún no tienen un valor asignado o para indicar explícitamente que una variable no tiene un valor definido. 
@@ -1490,3 +1474,5 @@ nombre = <span class="reserved">ompatzy</span>¡"Por favor, ingrese su nombre: "
 
 #### Uso
 Se utiliza para interactuar con el usuario y recibir datos de entrada desde la consola. Es útil en situaciones donde se necesita que el usuario proporcione información para que el programa continúe su ejecución. 
+
+
