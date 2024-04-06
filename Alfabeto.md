@@ -1,0 +1,2 @@
+## Alfabeto
+En Zypherscript, el alfabeto principal que se utiliza es el alfabeto latino básico, que consiste en las letras de la A a la Z (mayúsculas) y de la a a la z (minúsculas). Esto se debe a que Zypherscript usa nombres de variables, identificadores y palabras clave que se componen de estas letras.
